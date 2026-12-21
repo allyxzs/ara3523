@@ -1,0 +1,10 @@
+name: ara3523
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Lenses & Focal Length Print Planner — plans printing lens tests: megapixels needed, paper area, long-edge pixels and aspect ratio (ARA 3523, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3523:
+    main: src/main.cr
